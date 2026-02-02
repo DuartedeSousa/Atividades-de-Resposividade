@@ -1,0 +1,19 @@
+.topo{
+    background: #20003a;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 10px;
+    text-align: center;
+}
+
+.topo a{
+    color: aliceblue;
+    text-decoration: none;
+}
+
+@media (max-width: 768px){
+    .topo{
+    grid-template-columns: 1fr;
+}
+
+}

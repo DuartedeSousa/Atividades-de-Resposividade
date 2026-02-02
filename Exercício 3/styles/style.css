@@ -1,0 +1,15 @@
+.content{
+    padding: 20px;
+    background-color: azure
+}
+
+.content p{
+    color: black;
+    font-size: 80px;
+}
+
+@media (max-width: 600px){
+    .content p{
+    font-size: 40px;
+}
+}

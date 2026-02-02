@@ -1,0 +1,12 @@
+.topo{
+    background-color: #429aff;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px){
+    .topo{
+        background-color: #41b300;
+    }
+}
